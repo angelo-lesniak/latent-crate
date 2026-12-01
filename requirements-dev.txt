@@ -3,7 +3,7 @@
 # specifiers the way the in-image rewrite does.
 # podman-compose: tests/podman-compose.sh renders every Compose file
 # combination with the supported standalone provider, without an engine.
-PyYAML==6.0.3
-packaging==26.3
+PyYAML==6.0.4
+packaging==26.4
 podman-compose==1.6.0
-ruff==0.17.4
+ruff==0.17.6
